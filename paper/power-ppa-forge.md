@@ -19,6 +19,11 @@ not claim production cryptographic privacy.
 
 ## Capital-Structure Translation
 
+The Calvert Cliffs agreement illustrates what a buyer underwrites. Amazon contracted
+for output from an operating plant and a planned increase in that plant's capacity.
+Only the increase adds generating capacity. The public announcement gives no
+competing bids or change in required equity. [Constellation's contract announcement](https://investors.constellationenergy.com/node/10256/pdf)
+
 Project-finance underwriting usually treats contracted revenue, DSCR,
 counterparty concentration, and disclosure quality as lender inputs
 [ProjectFinancePrimer]. The checked-in scenario compares a 42.0%

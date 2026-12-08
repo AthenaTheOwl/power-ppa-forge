@@ -7,11 +7,10 @@ auction that clears the megawatts while keeping both facts sealed.
 
 ## What it does
 
-A single buyer can anchor the very biggest nuclear deals — Meta took 6.6 GW from
-Constellation, AWS 1.92 GW from Talen. The tier below that needs several offtakers
-on one asset, and there is no mechanism for it. Project finance wants offtake
-certainty; hyperscalers will not hand rivals their load profiles to get it. That
-standoff is where a lot of long-duration generation stalls.
+A single buyer can anchor a reactor. Meta signed for the output of Constellation's
+Clinton plant for 20 years starting in June 2027. This simulator asks what happens
+when no buyer wants the whole plant and each wants to keep its load profile private.
+[Clinton agreement, June 2025](https://about.fb.com/news/2025/06/meta-constellation-partner-clean-energy-project/)
 
 power-ppa-forge is the mechanism that breaks it: a multi-buyer Vickrey-style
 auction over one long-duration asset, with a bounded leak on what each buyer's bid
@@ -20,6 +19,19 @@ tested against matched two-, three-, and four-offtaker fixtures on the same
 notional 1 GW SMR. The receipt each
 buyer gets back discloses its own id, win or loss, allocation, payment, and one
 aggregate complementarity number — never anyone's price, never anyone's load shape.
+
+### What the public deals buy
+
+| Buyer and asset | Public terms through December 8, 2026 | What the MW count |
+|---|---|---|
+| Meta / Constellation, Clinton | 1,121 MW from June 2027 for 20 years | Output from a plant already in service, including a planned 30 MW increase. [Constellation, June 3, 2025](https://investors.constellationenergy.com/node/9241/pdf) |
+| Amazon / Talen, Susquehanna | Up to 1,920 MW through 2042, with the full quantity expected by 2032 | A staged purchase of existing output. [Talen filing, June 11, 2025](https://ir.talenenergy.com/static-files/90cce90c-e281-42c6-b686-ed6010dd8699) |
+| Amazon / Constellation, Calvert Cliffs | 690 MW under a 20-year agreement | Only 190 MW is planned new generating capacity, expected in 2030–32. The plant's output flows into PJM. [Constellation, September 30, 2026](https://investors.constellationenergy.com/node/10256/pdf) |
+| Meta / Vistra, TerraPower and Oklo | Up to 6.6 GW by 2035 across three partners | Portfolio target covering existing generation, uprates and reactors in development. [Meta, January 9, 2026](https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/) |
+
+At Calvert Cliffs, treating the whole contract as new build would add 500 MW to
+the expansion on paper. None of these announcements publishes the competing bids
+or lender equity terms needed to estimate the simulator's financing result.
 
 ## Try it
 
