@@ -52,6 +52,17 @@ st.caption(
     "project equity the mechanism frees up versus bilateral NDA chains."
 )
 
+with st.expander("What an emergency curtailment obligation buys"):
+    st.write(
+        "Texas approved net metering on December 11 for Amazon's proposed 1,200 MW load "
+        "at Comanche Peak. Once energized, the load must fully curtail within 30 minutes "
+        "of the emergency instruction defined in the order. Amazon can shorten that to "
+        "10 minutes by confirming its capability in writing. The order excludes this load "
+        "from ERCOT and transmission or distribution demand-response programs. A buyer "
+        "valuing the project should therefore leave that program revenue out."
+    )
+    st.markdown("[Texas PUC order, Conditions 1–3](https://interchange.puc.texas.gov/Documents/59399_106_1708981.PDF#page=20)")
+
 loaded = load_run()
 if loaded is None:
     st.warning("no committed run found under runs/v0_baseline/ - run `python -m power_ppa_forge simulate` first")

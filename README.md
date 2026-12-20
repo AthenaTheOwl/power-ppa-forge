@@ -22,8 +22,9 @@ aggregate complementarity number — never anyone's price, never anyone's load s
 
 ### What the public deals buy
 
-| Buyer and asset | Public terms through December 8, 2026 | What the MW count |
+| Buyer and asset | Public terms reviewed through December 20, 2026 | What the MW count |
 |---|---|---|
+| Amazon / Comanche Peak, Texas | The December 11 order approved net metering for a planned load of about 1,200 MW | After energization, Amazon must fully curtail when ERCOT issues the emergency instruction specified in Condition 1. The deadline is 30 minutes, reducible to 10 with written confirmation of capability. Condition 3 prohibits this load from participating in ERCOT or transmission/distribution demand-response programs. [PUCT order, pp. 19–20](https://interchange.puc.texas.gov/Documents/59399_106_1708981.PDF#page=20) |
 | Meta / Constellation, Clinton | 1,121 MW from June 2027 for 20 years | Output from a plant already in service, including a planned 30 MW increase. [Constellation, June 3, 2025](https://investors.constellationenergy.com/node/9241/pdf) |
 | Amazon / Talen, Susquehanna | Up to 1,920 MW through 2042, with the full quantity expected by 2032 | A staged purchase of existing output. [Talen filing, June 11, 2025](https://ir.talenenergy.com/static-files/90cce90c-e281-42c6-b686-ed6010dd8699) |
 | Amazon / Constellation, Calvert Cliffs | 690 MW under a 20-year agreement | Only 190 MW is planned new generating capacity, expected in 2030–32. The plant's output flows into PJM. [Constellation, September 30, 2026](https://investors.constellationenergy.com/node/10256/pdf) |
