@@ -1,4 +1,4 @@
-# DEC-PPF-003 — pay each winner its critical value
+# DEC-PPF-003: pay each winner its critical value
 
 ## Status
 

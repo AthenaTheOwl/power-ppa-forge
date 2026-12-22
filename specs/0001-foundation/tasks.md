@@ -1,6 +1,6 @@
-# Tasks — Foundation
+# Tasks: Foundation
 
-## PR 0002 — mechanism doc, scenario schema, paper skeleton
+## PR 0002: mechanism doc, scenario schema, paper skeleton
 
 - [ ] Author `mechanism/MECHANISM-v0.md` matching R-PPF-001 through
       R-PPF-003.
@@ -16,7 +16,7 @@
       `scripts/check_notional_disclosure.py`.
 - [ ] Add `pyproject.toml` with `sealed-bid-sourcing` dep.
 
-## PR 0003 — reference simulator
+## PR 0003: reference simulator
 
 - [ ] Implement `src/power_ppa_forge/mechanism/scoring.py` for the
       load-profile-complementarity-weighted scoring rule.
@@ -29,13 +29,13 @@
 - [ ] Write `tests/test_leakage_audit.py` (only bounded info
       leaks).
 
-## PR 0004 — paper draft v0
+## PR 0004: paper draft v0
 
 - [ ] Fill paper sections 1-5 (intro, mechanism, threat model,
       simulator, notional benchmark).
 - [ ] Run simulator on `v0_1gw_3offtakers.json`; produce the
       numerical table for section 5.
-- [ ] Fill section 6 (capital-structure consequence) — compute
+- [ ] Fill section 6 (capital-structure consequence): compute
       delta in required equity tranche under v0 mechanism vs.
       bilateral-NDA baseline.
 - [ ] Fill sections 7-8 (limitations, future work).

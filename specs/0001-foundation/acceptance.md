@@ -1,4 +1,4 @@
-# Acceptance — v0 Foundation
+# Acceptance: v0 Foundation
 
 "v0 done" means the mechanism doc is published, the notional
 benchmark runs end-to-end through the reference simulator, the
@@ -33,18 +33,18 @@ cd paper && pdflatex power-ppa-forge.tex
 - `python scripts/validate_schemas.py scenarios/ runs/` exits 0.
 - `python scripts/validate_leakage_bound.py
   mechanism/leakage_bounds.yaml` exits 0.
-- `python scripts/check_notional_disclosure.py paper/` exits 0 —
+- `python scripts/check_notional_disclosure.py paper/` exits 0:
   every number in the paper is either cited or flagged
   `(notional)`.
 
 ## Artifacts that must exist
 
 - `mechanism/MECHANISM-v0.md` and `mechanism/leakage_bounds.yaml`.
-- `scenarios/v0_1gw_3offtakers.json` — the notional benchmark.
-- `runs/v0_baseline/{allocation,payments,receipts}.json` —
+- `scenarios/v0_1gw_3offtakers.json`: the notional benchmark.
+- `runs/v0_baseline/{allocation,payments,receipts}.json`:
   simulator output on the benchmark.
-- `reports/capital_impact.md` — the headline equity-tranche delta.
-- `paper/power-ppa-forge.pdf` — compiled draft.
+- `reports/capital_impact.md`: the headline equity-tranche delta.
+- `paper/power-ppa-forge.pdf`: compiled draft.
 - `decisions/DEC-PPF-001` and `DEC-PPF-002`.
 
 ## Out of scope for v0
@@ -60,6 +60,6 @@ cd paper && pdflatex power-ppa-forge.tex
 A mechanism-design academic reads `mechanism/MECHANISM-v0.md` and
 agrees the construction is well-defined and the bounded-leakage
 claim is provable. A project-finance reader reads the paper's
-section 6 and recognizes the language — required equity tranche,
+section 6 and recognizes the language: required equity tranche,
 DSCR underwriting confidence. Both can re-run the simulator on the
 published benchmark and reproduce the table. That is the bar.

@@ -80,5 +80,5 @@ headings cleanly.
 
 PR 0002 lands `decisions/DEC-PPF-000-mechanism-doc-before-code.md`
 naming why the mechanism is fully specified in prose before any
-simulator code lands — the construction's correctness depends on
+simulator code lands, because the construction's correctness depends on
 the formal statement, not on what a simulator happens to do.
