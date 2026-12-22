@@ -1,7 +1,7 @@
 # power-ppa-forge
 
 Three hyperscalers want power off the same 1,000 MW reactor. None will tell the
-others how much it needs or what it would pay — those are the two facts a lender
+others how much it needs or what it would pay. Those are the two facts a lender
 needs and the two facts a competitor must never see. power-ppa-forge runs the
 auction that clears the megawatts while keeping both facts sealed.
 
@@ -18,7 +18,7 @@ reveals. It ships as a runnable simulator, a mechanism spec, and a white paper
 tested against matched two-, three-, and four-offtaker fixtures on the same
 notional 1 GW SMR. The receipt each
 buyer gets back discloses its own id, win or loss, allocation, payment, and one
-aggregate complementarity number — never anyone's price, never anyone's load shape.
+aggregate complementarity number, never anyone's price, never anyone's load shape.
 
 ### What the public deals buy
 
@@ -86,7 +86,7 @@ Without the curtailment fields, the score is exactly the one the other fixtures 
 
 A Streamlit page (`streamlit_app.py`) renders the three-offtaker baseline interactively:
 allocation metrics, the ranked offtaker table, and the capital headline. It reads
-the committed `runs/v0_baseline/` directly - no network, no secrets. The CLI exposes
+the committed `runs/v0_baseline/` directly: no network, no secrets. The CLI exposes
 all three cohort sizes; the browser remains the canonical baseline view.
 
 ```bash
@@ -103,13 +103,13 @@ branch `main`, main file `streamlit_app.py`.
 
 power-ppa-forge sits where four things the others already do meet:
 
-- [sealed-bid-sourcing](https://github.com/AthenaTheOwl/sealed-bid-sourcing) — the
+- [sealed-bid-sourcing](https://github.com/AthenaTheOwl/sealed-bid-sourcing): the
   PSI / MPC primitives that bound how much a bid leaks.
-- [interconnect-alpha](https://github.com/AthenaTheOwl/interconnect-alpha) —
+- [interconnect-alpha](https://github.com/AthenaTheOwl/interconnect-alpha):
   capacity-price calibration data, so the clearing prices aren't invented.
-- [grid-silicon](https://github.com/AthenaTheOwl/grid-silicon) — the asset side,
+- [grid-silicon](https://github.com/AthenaTheOwl/grid-silicon): the asset side,
   scoring whether the generation behind the auction is real or a form.
-- [agent-notary-layer](https://github.com/AthenaTheOwl/agent-notary-layer) — the
+- [agent-notary-layer](https://github.com/AthenaTheOwl/agent-notary-layer): the
   receipt schema that makes the auction audit trail hold up.
 
 ## Run it in full

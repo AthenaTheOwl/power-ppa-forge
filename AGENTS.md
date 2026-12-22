@@ -1,4 +1,4 @@
-# AGENTS.md — power-ppa-forge
+# AGENTS.md: power-ppa-forge
 
 Operating contract for AI agents working in this repo. Conventions
 match the rest of the AthenaTheOwl portfolio.
